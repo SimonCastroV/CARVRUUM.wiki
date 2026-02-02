@@ -1,22 +1,18 @@
-## ✅ Deliverables
+# CARVRUUM — Wiki del Proyecto
 
-1. Deliverable 1: Project definition and Software Requirements Specification
-1. Deliverable 2: Solution design and Functionality preview
-1. Deliverable 3: MVP
-1. Deliverable 4: MVP + Documentation
+**CARVRUUM** es una plataforma para **compra y venta de carros**.  
+Los usuarios pueden actuar como **Vendedor** (publica y vende su carro) o **Comprador** (busca y compra un carro).
 
-## 📝 Reports
+---
 
-### 1. Weekly Meetings
-* Weekly 1: YYYY-MM-DD
+## 🎯 Visión del producto
+### Problema
+Comprar o vender un carro suele ser lento, inseguro y poco organizado (información incompleta, poca confianza, mala comunicación).
 
-### 2. Retrospectiva
-* Retrospective 1
-* Retrospective 2
-* Retrospective 3
-* Retrospective 4
+### Solución
+Un marketplace donde:
+- **Vendedores** publican un carro con información completa.
+- **Compradores** exploran, filtran, ven detalles y contactan/gestionan compra.
+- El sistema registra el proceso y mantiene orden (publicaciones, favoritos, mensajes, estado de venta).
 
-## 🧪 Activities
-
-* Team members
-* Product vision board
+---
