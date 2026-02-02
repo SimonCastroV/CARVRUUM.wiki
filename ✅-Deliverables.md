@@ -1,4 +1,4 @@
-1. Deliverable 1: Project definition and Software Requirements Specification
-1. Deliverable 2: Solution design and Functionality preview
-1. Deliverable 3: MVP
-1. Deliverable 4: MVP + Documentation
+### 1. Deliverable 1: Project definition and Software Requirements Specification
+### 1. Deliverable 2: Solution design and Functionality preview
+### 1. Deliverable 3: MVP
+### 1. Deliverable 4: MVP + Documentation
