@@ -39,6 +39,18 @@
 | UR6 | THE application SHOULD PROVIDE a "Dark Mode" option to improve readability in low-light environments | 
 | UR7 | ALL critical actions, such as "Delete Publication", SHALL REQUIRE a secondary confirmation to prevent accidental data loss 
 ### 3. Logical Database
+### 3.3 Logical Database Requirements (LDR)
+
+| ID | Requirement |
+| :--- | :--- |
+| **LDR-01** | **Vehicle Entity:** Stores `marca`, `modelo`, `anio` (max_length=100/10), `precio` (max_digits=12), `kilometraje` (int), and `imagen` (ImageField). |
+| **LDR-02** | **Venta (Sales) Entity:** Stores financial snapshots including `precio_unitario`, `impuesto`, and `total` (decimal_places=0) to ensure historical price integrity. |
+| **LDR-03** | **Relationships:** A `Vehicle` belongs to one `User` (FK) and can be marked as favorite by multiple `Users` (M2M). One `Vehicle` can have multiple `VehicleImage` (FK). |
+| **LDR-04** | **Integrity Constraints:** The `folio` in the `Venta` model MUST be unique and follows the format `V-YYYY-000000` to ensure transaction traceability. |
+| **LDR-05** | **Integrity Constraints:** `Venta` records use `models.PROTECT` on `vehicle`, `comprador`, and `vendedor` to prevent the deletion of transaction history if a user or car is removed. |
+| **LDR-06** | **Accessing Capabilities:** The system SHALL provide indexing and ordering by `creado_en` (descending) for the sales history to optimize dashboard performance. |
+| **LDR-07** | **Data Retention:** Transactional data in the `Venta` table SHALL be retained permanently for legal and accounting purposes, even if the original `Vehicle` listing is deleted. |
+| **LDR-08** | **Frequency of Use:** `Vehicle` and `VehicleImage` tables are high-frequency read/write entities, whereas `Venta` is high-frequency write but low-frequency read (archival style). |
 ### 4. Constraints
 ## III. Video
 ## IV. Project Management
