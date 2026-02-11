@@ -12,3 +12,9 @@
 
 ## Weekly 2: 2026-02-10
 
+| Member                     | 1. Work completed last week                                                                 | 2. Issues / blockers?                           | 3. Plan for this week                                      |
+|----------------------------|--------------------------------------------------------------------------------------------|------------------------------------------------|------------------------------------------------------------|
+| **Simon Castro Valencia**   | Redactó la introducción del proyecto y objetivos                                                               | Ninguno                                        | Subir el video a la Wiki y asegurar que todos los recursos estén disponibles |
+| **Santiago Villamizar Agudelo** | Redactó la introducción del proyecto y objetivos                                             | Ninguno                                        | Revisar la introducción y asegurarse de que esté alineada con el resto del contenido |
+| **Leidy Gallo Vargas**      | Adjuntó todo el material en la Wiki y organizó los documentos para la entrega | Ninguno                                        | Revisión de los requisitos y ajustes finales para su integración en el proyecto |
+| **Malvin Yesid Rivera Ciro** | Elaboró los requisitos funcionales de acuerdo a la plantilla para especificar los requerimientos               | Ninguno                                        | Confirmar que toda la información esté correctamente organizada y accesible en la Wiki |
