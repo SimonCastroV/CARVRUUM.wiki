@@ -7,7 +7,34 @@
 
 ### 1.1. Product perspective
 
-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+**CarVruum** is a lightweight web application where users can **publish used-car listings**, **discover and filter vehicles**, **save favorites**, **compare listings**, and **contact sellers**. CarVruum is implemented with **Django** and targets the used-vehicle marketplace domain.
+
+**Codebase**  
+The system is built around a Django backend with first-class support for listing media, enforcing **a minimum of 1 and a maximum of 10 photos per vehicle**. The codebase is designed to remain **modular and extensible**, enabling future capabilities (e.g., notifications, identity verification, reporting/analytics, and payments) without requiring core architectural rework.
+
+**Deployment context (future)**  
+CarVruum will run on the **latest stable release of Python** and will be packaged and deployed using **Docker containers**. Hosting strategy (provider and operating model) will be **evaluated and selected later**.
+
+**Interfaces**  
+- A **responsive web user interface** supporting buyer, seller, and administrative workflows.  
+- **HTTP/HTTPS** as the primary transport for user interactions and system operations.  
+- A **REST API (recommended)** to decouple business logic from presentation, thereby improving testability, enabling future clients (e.g., mobile applications), and facilitating integrations with external services when required.
+
+**External services (future)**  
+Depending on the final scope, CarVruum may integrate with optional third-party services such as a **payment gateway**, **geolocation/maps**, **notification delivery** (email/SMS/push), **analytics**, and/or **WhatsApp** (via direct linking or formal API integration) to support buyer–seller communication.
+
+**Resource footprint**  
+The runtime footprint is expected to vary based on deployment topology and workload characteristics (e.g., concurrent users, search/filter complexity, and image volume). In practice, the dominant storage driver will be listing media, given the allowance of up to **10 images per listing**.
+
+**Data scope**  
+CarVruum stores vehicle listing data (attributes, pricing, photos, and location) and a constrained user profile consisting of:  
+- **username**  
+- **phone number**  
+- **email address**  
+- **city**  
+- **published vehicles**  
+- **favorites**
+
 
 ### 1.2. Product functions
 
