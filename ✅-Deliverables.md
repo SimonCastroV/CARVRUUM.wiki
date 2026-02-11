@@ -16,14 +16,15 @@
 |FR10 | THE system SHALL INTEGRATE a secure payment gateway to handle transaction processing | Must | UNDEFINED |
 |FR11 | THE web application COULD PROVIDE THE users WITH THE ABILITY TO customize their profile (avatar, bio, contact preferences) | Could | UNDEFINED |
 |FR12 | IF a user is logged in, THEN THE system SHALL PROVIDE a dashboard to manage their active vehicle sales | Must | UNDEFINED |
-|FR13 | IF the user clicks login THEN THE system SHALL display a window where he can enter his username and password | Must | UNDEFINED |
-|FR14 | IF the user clicks login THEN THE system SHALL display a window where he can enter his username and password | Must | UNDEFINED |
-|FR15 | IF the user clicks login THEN THE system SHALL display a window where he can enter his username and password | Must | UNDEFINED |
-|FR16 | IF the user clicks login THEN THE system SHALL display a window where he can enter his username and password | Must | UNDEFINED |
-|FR17 | IF the user clicks login THEN THE system SHALL display a window where he can enter his username and password | Must | UNDEFINED |
-|FR18 | IF the user clicks login THEN THE system SHALL display a window where he can enter his username and password | Must | UNDEFINED |
-|FR19 | IF the user clicks login THEN THE system SHALL display a window where he can enter his username and password | Must | UNDEFINED |
-|FR20 | IF the user clicks login THEN THE system SHALL display a window where he can enter his username and password | Must | UNDEFINED |
+|FR13 | THE system SHALD PROVIDE real-time notifications to users regarding chat messages or status updates on their listings | Should | UNDEFINED |
+|FR14 | THE application SHALL PROVIDE sellers WITH THE ABILITY TO view reports and statistics on their active vehicle listings | Should | UNDEFINED |
+|FR15 | THE system SHALL MAINTAIN a history of all transactions and past interactions for both buyers and sellers | Must | UNDEFINED |
+|FR16 | THE application SHALL display all active listings in a grid or list view for public browsing | Must | UNDEFINED |
+|FR17 | WHILE a user is searching, THE system SHOULD PROVIDE location of the vehicles to find vehicles within a specific area | Should | UNDEFINED |
+|FR18 | THE system SHALL PROVIDE a profile visualization page for users to view seller ratings and public information | Must | UNDEFINED |
+|FR19 | THE system SHALL PROVIDE sellers WITH THE ABILITY TO edit vehicle information for their existing listings | Must | UNDEFINED |
+|FR20 | IF a seller decides to remove a vehicle, THEN THE application SHALL ALLOW them to delete the publication permanently | Must | UNDEFINED |
+|FR21 | THE application SHOULD ALLOW users to report a publication IF it contains inappropriate content or fraudulent information permanently | Should | UNDEFINED |
 
 
 
