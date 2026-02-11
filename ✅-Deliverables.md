@@ -46,20 +46,26 @@
 | **LDR-01** | **Vehicle Entity:** Stores `marca`, `modelo`, `anio` (max_length=100/10), `precio` (max_digits=12), `kilometraje` (int), and `imagen` (ImageField). |
 | **LDR-02** | **Venta (Sales) Entity:** Stores financial snapshots including `precio_unitario`, `impuesto`, and `total` (decimal_places=0) to ensure historical price integrity. |
 | **LDR-03** | **Relationships:** A `Vehicle` belongs to one `User` (FK) and can be marked as favorite by multiple `Users` (M2M). One `Vehicle` can have multiple `VehicleImage` (FK). |
-| **LDR-04** | **Integrity Constraints:** The `folio` in the `Venta` model MUST be unique and follows the format `V-YYYY-000000` to ensure transaction traceability. |
-| **LDR-05** | **Integrity Constraints:** `Venta` records use `models.PROTECT` on `vehicle`, `comprador`, and `vendedor` to prevent the deletion of transaction history if a user or car is removed. |
-| **LDR-06** | **Accessing Capabilities:** The system SHALL provide indexing and ordering by `creado_en` (descending) for the sales history to optimize dashboard performance. |
-| **LDR-07** | **Data Retention:** Transactional data in the `Venta` table SHALL be retained permanently for legal and accounting purposes, even if the original `Vehicle` listing is deleted. |
-| **LDR-08** | **Frequency of Use:** `Vehicle` and `VehicleImage` tables are high-frequency read/write entities, whereas `Venta` is high-frequency write but low-frequency read (archival style). |
-| **LDR-09** | **Conversation Entity:** Stores a unique link between a `vehicle`, a `buyer`, and a `seller` to prevent duplicate chat threads for the same listing. |
-| **LDR-10** | **Message Entity:** Stores `text` (TextField), `image` (upload_to="chat_images/"), and tracking timestamps (`created_at`, `read_at`). |
-| **LDR-11** | **Relationships:** A `Message` is linked to one `Conversation` (FK) and one `User` as the sender (FK). |
-| **LDR-12** | **Integrity Constraints:** The `Conversation` model enforces a `unique_together` constraint on (`vehicle`, `buyer`, `seller`) to ensure data consistency. |
-| **LDR-13** | **Integrity Constraints:** Messages use `CASCADE` deletion; if a `Conversation` is removed, all associated `Messages` are permanently deleted. |
-| **LDR-14** | **Accessing Capabilities:** The system SHALL provide message ordering by `created_at` (ascending) to maintain chronological consistency in chat views. |
-| **LDR-15** | **Frequency of Use:** The `Message` table is a very high-frequency read/write entity, requiring optimized querying for real-time interaction. |
-| **LDR-16** | **Data Retention:** `read_at` status is updated only once per message to track interaction, and images are stored in a specific `chat_images/` directory. |
+| **LDR-04** | **Accessing Capabilities:** The system SHALL provide indexing and ordering by `creado_en` (descending) for the sales history to optimize dashboard performance. |
+| **LDR-05** | **Data Retention:** Transactional data in the `Venta` table SHALL be retained permanently for legal and accounting purposes, even if the original `Vehicle` listing is deleted. |
+| **LDR-06** | **Frequency of Use:** `Vehicle` and `VehicleImage` tables are high-frequency read/write entities, whereas `Venta` is high-frequency write but low-frequency read (archival style). |
+| **LDR-07** | **Conversation Entity:** Stores a unique link between a `vehicle`, a `buyer`, and a `seller` to prevent duplicate chat threads for the same listing. |
+| **LDR-08** | **Message Entity:** Stores `text` (TextField), `image` (upload_to="chat_images/"), and tracking timestamps (`created_at`, `read_at`). |
+| **LDR-09** | **Relationships:** A `Message` is linked to one `Conversation` (FK) and one `User` as the sender (FK). |
+| **LDR-10** | **Accessing Capabilities:** The system SHALL provide message ordering by `created_at` (ascending) to maintain chronological consistency in chat views. |
+| **LDR-11** | **Frequency of Use:** The `Message` table is a very high-frequency read/write entity, requiring optimized querying for real-time interaction. |
+| **LDR-12** | **Data Retention:** `read_at` status is updated only once per message to track interaction, and images are stored in a specific `chat_images/` directory. |
 ### 4. Constraints
+### 3.4 Design Constraints (DC)
+
+| ID | Constraint |
+| :--- | :--- |
+| **DC-01** | **Database Integrity:** Sales records SHALL use `models.PROTECT` on `vehicle`, `comprador`, and `vendedor` relations to prevent deletion of historical transaction data. |
+| **DC-02** | **Data Consistency:** The `Conversation` model MUST enforce a `unique_together` constraint on (`vehicle`, `buyer`, `seller`) to prevent redundant chat threads. |
+| **DC-03** | **Financial Precision:** All monetary fields (`precio`, `total`, `impuesto`) SHALL use `DecimalField` with 0 decimal places to maintain integer consistency. |
+| **DC-04** | **Snapshot Integrity:** The `Venta` model SHALL store a static snapshot of vehicle data (`marca`, `modelo`, `ano`) to ensure receipts remain unchanged if the original listing is edited. |
+| **DC-05** | **Calculated Fields:** The `total` and `impuesto` fields MUST be automatically calculated and quantized to integers before saving to ensure financial accuracy. |
+
 ## III. Video
 ## IV. Project Management
 # 2. Deliverable 2: Solution design and Functionality preview
