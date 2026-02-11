@@ -1,6 +1,10 @@
 # 1. Deliverable 1: Project definition and Software Requirements Specification
 ## I. Introduction
 ## II. Specific Requirements
+### 1. Functional Requirements (FR)
+### 2. Usability Requirements
+### 3. Logical Database
+### 4. Constraints
 ## III. Video
 ## IV. Project Management
 # 2. Deliverable 2: Solution design and Functionality preview
