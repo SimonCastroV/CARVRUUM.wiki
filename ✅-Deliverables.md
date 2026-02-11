@@ -18,7 +18,7 @@ CarVruum will run on the **latest stable release of Python** and will be package
 **Interfaces**  
 - A **responsive web user interface** supporting buyer, seller, and administrative workflows.  
 - **HTTP/HTTPS** as the primary transport for user interactions and system operations.  
-- A **REST API (recommended)** to decouple business logic from presentation, thereby improving testability, enabling future clients (e.g., mobile applications), and facilitating integrations with external services when required.
+- A **REST API ** to decouple business logic from presentation, thereby improving testability, enabling future clients (e.g., mobile applications), and facilitating integrations with external services when required.
 
 **External services (future)**  
 Depending on the final scope, CarVruum may integrate with optional third-party services such as a **payment gateway**, **geolocation/maps**, **notification delivery** (email/SMS/push), **analytics**, and/or **WhatsApp** (via direct linking or formal API integration) to support buyer–seller communication.
