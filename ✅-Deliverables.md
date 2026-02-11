@@ -7,11 +7,17 @@
 
 ### 1.1. Product perspective
 
-aaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 
 ### 1.2. Product functions
 
-aaaaaaaa
+* User registration, login, and logout.
+* Display vehicle listings (new and used).
+* Upload vehicle details (including images and specifications).
+* Search vehicles by filters (price, brand, year, mileage).
+* Save favorite vehicles.
+* Real-time messaging between buyers and sellers.
+
 
 ### 1.3. User characteristics
 
