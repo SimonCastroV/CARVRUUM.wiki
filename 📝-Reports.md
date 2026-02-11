@@ -1,7 +1,14 @@
 # 1. Weekly Meetings
+
 ## Weekly 1: 2026-02-02
-En esta reunión revisamos y actualizamos la estructura de la Wiki del proyecto para que quedara organizada por secciones (deliverables, reports y actividades).  
-También definimos con mayor claridad el alcance inicial de CARVRUUM y los 20 requisitos que vamos a desarrollar en el proyecto.
+
+| Member                     | 1. Work completed last week                                                                 | 2. Issues / blockers?                           | 3. Plan for this week                                      |
+|----------------------------|--------------------------------------------------------------------------------------------|------------------------------------------------|------------------------------------------------------------|
+| **Simon Castro Valencia**   | Revisión y actualización de la estructura de la Wiki del proyecto                           | Ninguno                                        | Organizar la Wiki por secciones: deliverables, reports y actividades |
+| **Santiago Villamizar Agudelo** | Definición del alcance inicial de CARVRUUM y los 20 requisitos a desarrollar en el proyecto | Ninguno                                        | Detallar los requisitos en la Wiki y asignar responsables  |
+| **Leidy Gallo Vargas**      | Actualización de la estructura de la Wiki con secciones claras                             | Ninguno                                        | Asegurar que todos los requisitos estén documentados y organizados en la Wiki |
+| **Malvin Yesid Rivera Ciro** | Revisión de los requisitos definidos para el proyecto CARVRUUM                             | Ninguno                                        | Definir un plan de acción para la implementación de los 20 requisitos en el sprint inicial |
+
 
 ## Weekly 2: 2026-02-10
 
