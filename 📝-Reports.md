@@ -5,11 +5,3 @@ También definimos con mayor claridad el alcance inicial de CARVRUUM y los 20 re
 
 ## Weekly 2: 2026-02-10
 
-
-
-
-# 2. Retrospectiva
-## Retrospective 1
-## Retrospective 2
-## Retrospective 3
-## Retrospective 4
