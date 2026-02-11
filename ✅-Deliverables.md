@@ -51,6 +51,14 @@
 | **LDR-06** | **Accessing Capabilities:** The system SHALL provide indexing and ordering by `creado_en` (descending) for the sales history to optimize dashboard performance. |
 | **LDR-07** | **Data Retention:** Transactional data in the `Venta` table SHALL be retained permanently for legal and accounting purposes, even if the original `Vehicle` listing is deleted. |
 | **LDR-08** | **Frequency of Use:** `Vehicle` and `VehicleImage` tables are high-frequency read/write entities, whereas `Venta` is high-frequency write but low-frequency read (archival style). |
+| **LDR-09** | **Conversation Entity:** Stores a unique link between a `vehicle`, a `buyer`, and a `seller` to prevent duplicate chat threads for the same listing. |
+| **LDR-10** | **Message Entity:** Stores `text` (TextField), `image` (upload_to="chat_images/"), and tracking timestamps (`created_at`, `read_at`). |
+| **LDR-11** | **Relationships:** A `Message` is linked to one `Conversation` (FK) and one `User` as the sender (FK). |
+| **LDR-12** | **Integrity Constraints:** The `Conversation` model enforces a `unique_together` constraint on (`vehicle`, `buyer`, `seller`) to ensure data consistency. |
+| **LDR-13** | **Integrity Constraints:** Messages use `CASCADE` deletion; if a `Conversation` is removed, all associated `Messages` are permanently deleted. |
+| **LDR-14** | **Accessing Capabilities:** The system SHALL provide message ordering by `created_at` (ascending) to maintain chronological consistency in chat views. |
+| **LDR-15** | **Frequency of Use:** The `Message` table is a very high-frequency read/write entity, requiring optimized querying for real-time interaction. |
+| **LDR-16** | **Data Retention:** `read_at` status is updated only once per message to track interaction, and images are stored in a specific `chat_images/` directory. |
 ### 4. Constraints
 ## III. Video
 ## IV. Project Management
