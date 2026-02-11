@@ -7,11 +7,11 @@
 
 ### 1.1. Product perspective
 
-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaa
 
 ### 1.2. Product functions
 
-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaa
 
 ### 1.3. User characteristics
 
