@@ -29,6 +29,15 @@
 
 
 ### 2. Usability Requirements
+| ID | Usability Requirement (exact wording) | 
+| :--- | :--- |
+| UR1 | THE application SHALL be responsive, allowing users to browse and manage listings seamlessly on both desktop and mobile devices 
+| UR2 | THE vehicle upload form SHALL be intuitive, allowing a user to complete a listing in fewer than 5 minutes | 
+| UR3 | THE system SHALL PROVIDE clear visual feedback within 2 seconds AFTER a user performs a search or applies filters | 
+| UR4 | THE chat interface SHALL be designed to mimic familiar messaging apps to minimize the learning curve for buyers and sellers | 
+| UR5 | IF a user encounters an error during payment or registration, THEN THE system SHALL display a human-readable message explaining how to fix it | 
+| UR6 | THE application SHOULD PROVIDE a "Dark Mode" option to improve readability in low-light environments | 
+| UR7 | ALL critical actions, such as "Delete Publication", SHALL REQUIRE a secondary confirmation to prevent accidental data loss 
 ### 3. Logical Database
 ### 4. Constraints
 ## III. Video
