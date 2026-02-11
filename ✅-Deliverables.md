@@ -1,7 +1,42 @@
-# 1. Deliverable 1: Project definition and Software Requirements Specification
-## I. Introduction
-## II. Specific Requirements
-### 1. Functional Requirements (FR)
+<details>
+  <summary><strong>Deliverable 1: Project definition and Software Requirements Specification</strong></summary>
+
+# Deliverable 1: Project definition and Software Requirements Specification
+
+## 1. Introduction
+
+### 1.1. Product perspective
+
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+
+### 1.2. Product functions
+
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+
+### 1.3. User characteristics
+
+The main audience of the web application will consist of individual users interested in buying or selling vehicles, as well as dealerships that wish to display and commercialize their automobiles through the platform. The target audience is people aged 18 and over, including the general public interested in the vehicle buying and selling market.
+
+### 1.4. Limitations
+
+* **Security** The web application will manage basic personal user information, including contact details and login credentials. Authentication and access control mechanisms will be implemented to protect user data. Verification between buyer and seller will be carried out through the chat feature, which allows the exchange of messages and images; however, the platform is not responsible for the accuracy or authenticity of the information shared between users.
+
+* **Connectivity** An internet connection is required for the proper operation of the application, including registration, login, vehicle listing, search functionality, and the use of the chat feature with image sharing.
+
+* **Scope** The platform is limited to facilitating contact between vehicle buyers and sellers through vehicle listings and direct communication. Online payments, financing services, and legal purchase–sale procedures are not included in this version of the system.
+
+* **Performance** The system is designed to support a moderate number of concurrent users, ensuring acceptable response times under normal usage conditions.
+
+* **Communication** The chat feature supports text messages and image sharing between buyers and sellers. Advanced communication features such as voice calls, video calls, or file sharing other than images are not supported.
+
+* **Compatibility** The web application is optimized for modern web browsers, and proper operation is not guaranteed on outdated browsers or devices with limited technical capabilities.
+
+---
+
+## 2. Specific requirements
+
+### 2.1. Functional Requirements (FR)
+
 | ID | Requirement (exact wording) | Priority | Sprint |
 | :-- | :-- | :-- | :-- | 
 |FR1 | IF the user clicks login THEN THE system SHALL display a window where he can enter his username and password | Must | UNDEFINED |
@@ -26,9 +61,8 @@
 |FR20 | IF a seller decides to remove a vehicle, THEN THE application SHALL ALLOW them to delete the publication permanently | Must | UNDEFINED |
 |FR21 | THE application SHOULD ALLOW users to report a publication IF it contains inappropriate content or fraudulent information permanently | Should | UNDEFINED |
 
+### 2.2. Usability requirements
 
-
-### 2. Usability Requirements
 | ID | Usability Requirement (exact wording) | 
 | :--- | :--- |
 | UR1 | THE application SHALL be responsive, allowing users to browse and manage listings seamlessly on both desktop and mobile devices 
@@ -38,8 +72,8 @@
 | UR5 | IF a user encounters an error during payment or registration, THEN THE system SHALL display a human-readable message explaining how to fix it | 
 | UR6 | THE application SHOULD PROVIDE a "Dark Mode" option to improve readability in low-light environments | 
 | UR7 | ALL critical actions, such as "Delete Publication", SHALL REQUIRE a secondary confirmation to prevent accidental data loss 
-### 3. Logical Database
-### 3.3 Logical Database Requirements (LDR)
+
+### 2.3. Logical database requirements
 
 | ID | Requirement |
 | :--- | :--- |
@@ -55,8 +89,8 @@
 | **LDR-10** | **Accessing Capabilities:** The system SHALL provide message ordering by `created_at` (ascending) to maintain chronological consistency in chat views. |
 | **LDR-11** | **Frequency of Use:** The `Message` table is a very high-frequency read/write entity, requiring optimized querying for real-time interaction. |
 | **LDR-12** | **Data Retention:** `read_at` status is updated only once per message to track interaction, and images are stored in a specific `chat_images/` directory. |
-### 4. Constraints
-### 3.4 Design Constraints (DC)
+
+### 2.4. Constraints
 
 | ID | Constraint |
 | :--- | :--- |
@@ -66,8 +100,24 @@
 | **DC-04** | **Snapshot Integrity:** The `Venta` model SHALL store a static snapshot of vehicle data (`marca`, `modelo`, `ano`) to ensure receipts remain unchanged if the original listing is edited. |
 | **DC-05** | **Calculated Fields:** The `total` and `impuesto` fields MUST be automatically calculated and quantized to integers before saving to ensure financial accuracy. |
 
-## III. Video
-## IV. Project Management
-# 2. Deliverable 2: Solution design and Functionality preview
-# 3. Deliverable 3: MVP
-# 4. Deliverable 4: MVP + Documentation
+---
+
+## 3. Video
+
+---
+
+</details>
+
+
+
+<details>
+  <summary><strong>Deliverable 2: Solution design and Functionality preview</strong></summary>
+</details>
+
+<details>
+  <summary><strong>Deliverable 3: MVP</strong></summary>
+</details>
+
+<details>
+  <summary><strong>Deliverable 4: MVP + Documentation</strong></summary>
+</details>
