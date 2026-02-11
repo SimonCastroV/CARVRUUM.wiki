@@ -2,6 +2,9 @@
 ## I. Introduction
 ## II. Specific Requirements
 ### 1. Functional Requirements (FR)
+| ID | Requirement (exact wording) | Priority | Sprint |
+|FR1 | IF the user clicks login THEN THE system SHALL display a window where he can enter his username and password | Must | UNDEFINED |
+
 ### 2. Usability Requirements
 ### 3. Logical Database
 ### 4. Constraints
