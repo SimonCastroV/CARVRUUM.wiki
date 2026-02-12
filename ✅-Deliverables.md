@@ -81,7 +81,6 @@ The main audience of the web application will consist of individual users intere
 |FR7 | IF a user finds a vehicle of interest, THEN THE application SHALL ALLOW the user to add the vehicle to a favorites list | Must | UNDEFINED |
 |FR8 | THE application SHOULD ALLOW users to select multiple vehicles to compare their specifications side-by-side | Should | UNDEFINED |
 |FR9 | AFTER a buyer initiates contact, THE system SHALL PROVIDE a real-time buyer-seller chat interface | Must | UNDEFINED |
-|FR10 | THE system SHALL INTEGRATE a secure payment gateway to handle transaction processing | Must | UNDEFINED |
 |FR11 | THE web application COULD PROVIDE THE users WITH THE ABILITY TO customize their profile (avatar, bio, contact preferences) | Could | UNDEFINED |
 |FR12 | IF a user is logged in, THEN THE system SHALL PROVIDE a dashboard to manage their active vehicle sales | Must | UNDEFINED |
 |FR13 | THE system SHALD PROVIDE real-time notifications to users regarding chat messages or status updates on their listings | Should | UNDEFINED |
