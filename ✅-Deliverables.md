@@ -137,6 +137,7 @@ The main audience of the web application will consist of individual users intere
 ## 3. Video
 
 [Link al video](https://youtu.be/Fzt7gXT9xsg)
+
 ---
 
 </details>
