@@ -72,9 +72,9 @@ The main audience of the web application will consist of individual users intere
 
 | ID | Requirement (exact wording) | Priority | Sprint |
 | :-- | :-- | :-- | :-- | 
-|FR1 | IF the user clicks login THEN THE system SHALL display a window where he can enter his username and password | Must | UNDEFINED |
-|FR2 | IF the user enters incorrect credentials during login THEN THE system SHALL display an authentication error message | Must | UNDEFINED |
-|FR3 | IF the user clicks sign in THEN THE system SHALL display a window where he can fill up the details of the new account | Must | UNDEFINED |
+|FR1 | IF the user clicks login THEN THE system SHALL display a window where he can enter his username and password | Must | S1 |
+|FR2 | IF the user enters incorrect credentials during login THEN THE system SHALL display an authentication error message | Must | S1 |
+|FR3 | IF the user clicks sign in THEN THE system SHALL display a window where he can fill up the details of the new account | Must | S1 |
 |FR4 | THE SYSTEM SHALL PROVIDE the users WITH THE ABILITY TO upload vehicle listings including images and specifications | Must | UNDEFINED |
 |FR5 | THE system SHALL ALLOW users to list vehicles for sale (new and used) through a standardized form | Must | UNDEFINED |
 |FR6 | WHILE a user is browsing, THE system SHOULD PROVIDE advanced filters (price, brand, year, mileage) to narrow search results | Should | UNDEFINED |
