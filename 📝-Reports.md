@@ -35,6 +35,13 @@
 
 ## Weekly 4: 2026-02-23
 
+| Member                     | 1. Work completed last week                                                                 | 2. Issues / blockers?                           | 3. Plan for this week                                      |
+|----------------------------|--------------------------------------------------------------------------------------------|------------------------------------------------|------------------------------------------------------------|
+| **Simon Castro Valencia**   | Reviewed the professor's feedback and identified areas for improvement. Worked on fixing those issues. | None | Continue fixing feedback issues and ensure all requirements are in line with expectations. |
+| **Santiago Villamizar Agudelo** | Completed the functional requirements for Sprint 2.                                        | Pending review from the team before making the push. | Review the team's feedback and make necessary adjustments before pushing the changes. |
+| **Leidy Gallo Vargas**      | Reviewed the feedback from the professor and worked on fixing the issues.                 | None                                           | Finalize adjustments based on the feedback and help Santiago review his requirements. |
+| **Malvin Yesid Rivera Ciro** | Reviewed the professor's feedback and identified areas for improvement.                   | None                                           | Assist in reviewing the Sprint 2 requirements and help Santiago with any necessary fixes before pushing. |
+
 ---
 
 ## Weekly 5: 2026-03-02
