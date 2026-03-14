@@ -153,7 +153,7 @@ The main audience of the web application will consist of individual users intere
 
 ### 1.1. Deployment Diagram
 
-<img width="1150" height="950" alt="Deployment_diagram" src="https://github.com/user-attachments/assets/39114ffa-759c-40f1-9b60-f4fb5fe7d121" />
+<img width="900" height="740" alt="Deployment_diagram" src="https://github.com/user-attachments/assets/39114ffa-759c-40f1-9b60-f4fb5fe7d121" />
 
 ### 1.2. Component Diagram 
 
