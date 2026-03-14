@@ -7,7 +7,7 @@
 
 # 2. Product vision board
 
-<img width="1081" height="765" alt="Vision Board drawio" src="https://github.com/user-attachments/assets/0dd4322c-cfcb-4c50-92ef-01c92c35f96c" />
+<img width="900" height="700" alt="Vision Board drawio" src="https://github.com/user-attachments/assets/0dd4322c-cfcb-4c50-92ef-01c92c35f96c" />
 
 # 3. Requirements Prioritisation (MoSCoW)
 
