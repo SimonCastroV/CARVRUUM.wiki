@@ -157,11 +157,11 @@ The main audience of the web application will consist of individual users intere
 
 ### 1.2. Component Diagram 
 
-<img width="1150" height="600" alt="Diagrama de componentes" src="https://github.com/user-attachments/assets/c839024e-ec9e-4fc1-8c9d-a84b6b6eba7f" />
+<img width="900" height="455" alt="Diagrama de componentes" src="https://github.com/user-attachments/assets/c839024e-ec9e-4fc1-8c9d-a84b6b6eba7f" />
 
 ### 1.3. Data Model
 
-<img width="1150" height="450" alt="Modelo de Datos drawio" src="https://github.com/user-attachments/assets/30bd0a55-70d2-4b36-968b-4dac3996330f" />
+<img width="900" height="350" alt="Modelo de Datos drawio" src="https://github.com/user-attachments/assets/30bd0a55-70d2-4b36-968b-4dac3996330f" />
 
 ## 2. Mockups
 
