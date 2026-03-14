@@ -34,3 +34,19 @@
 | FR19 | THE system SHALL PROVIDE sellers WITH THE ABILITY TO edit vehicle information for their existing listings | Must     |
 | FR20 | IF a seller decides to remove a vehicle, THEN THE application SHALL ALLOW them to delete the publication permanently | Must     |
 | FR21 | THE application SHOULD ALLOW users to report a publication IF it contains inappropriate content or fraudulent information permanently | Should    |
+
+# 4. Deployment Diagram
+
+<img width="900" height="740" alt="Deployment_diagram" src="https://github.com/user-attachments/assets/39114ffa-759c-40f1-9b60-f4fb5fe7d121" />
+
+# 5. Component Diagram 
+
+<img width="900" height="455" alt="Diagrama de componentes" src="https://github.com/user-attachments/assets/c839024e-ec9e-4fc1-8c9d-a84b6b6eba7f" />
+
+# 6. Data Model
+
+<img width="900" height="350" alt="Modelo de Datos drawio" src="https://github.com/user-attachments/assets/30bd0a55-70d2-4b36-968b-4dac3996330f" />
+
+# 7. Implementation Diagram
+
+<img width="900" height="500" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/29480f06-ba33-4736-9143-e8920a054859" />
