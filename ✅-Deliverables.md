@@ -146,6 +146,31 @@ The main audience of the web application will consist of individual users intere
 
 <details>
   <summary><strong>Deliverable 2: Solution design and Functionality preview</strong></summary>
+
+# Deliverable 2: Solution design and Functionality preview
+
+## 1. Architecture & Data 
+
+### 1.1. Deployment Diagram
+
+<img width="1150" height="950" alt="Deployment_diagram" src="https://github.com/user-attachments/assets/39114ffa-759c-40f1-9b60-f4fb5fe7d121" />
+
+### 1.2. Component Diagram 
+
+<img width="1150" height="600" alt="Diagrama de componentes" src="https://github.com/user-attachments/assets/c839024e-ec9e-4fc1-8c9d-a84b6b6eba7f" />
+
+### 1.3. Data Model
+
+<img width="1150" height="450" alt="Modelo de Datos drawio" src="https://github.com/user-attachments/assets/30bd0a55-70d2-4b36-968b-4dac3996330f" />
+
+## 2. Mockups
+
+[MockUp Carvruum](https://clean-photo-99314488.figma.site/)
+
+## 3. Video
+
+[Link al video](https://youtu.be/uvL6JVgX4KE)
+
 </details>
 
 <details>
