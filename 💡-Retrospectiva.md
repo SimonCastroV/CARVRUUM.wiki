@@ -21,6 +21,29 @@
 
 <details>
   <summary><strong>Retrospective 2</strong></summary>
+
+## Continuar (Buenas prácticas)
+* **Mantener un repositorio ordenado y funcional:** Continuar con la buena práctica de documentar correctamente el proyecto en el README y mantener el repositorio actualizado, ya que esto facilitó la ejecución y comprensión general del avance.
+* **Seguir fortaleciendo la base técnica del proyecto:** Continuar trabajando sobre una arquitectura y un modelo de datos coherentes, porque se evidenció una estructura clara en las entidades y relaciones principales del sistema.
+* **Conservar la evidencia funcional del producto:** Seguir mostrando avances concretos en la aplicación y en el video, ya que se logró evidenciar implementación real de funcionalidades del backlog.
+* **Mantener la disposición del equipo para incorporar feedback:** Continuar revisando y ajustando los entregables a partir de las observaciones recibidas, especialmente en los artefactos de diseño y en la presentación del sprint.
+
+## Inicio (Mejoras)
+* **Completar cada requerimiento con criterios de aceptación, tareas y responsables:** A partir de esta iteración, cada historia o requerimiento debe quedar completamente trazable para facilitar su validación y seguimiento dentro del sprint.
+* **Actualizar semanalmente la sección de reuniones:** Registrar todas las reuniones del sprint de forma constante, incluyendo qué hizo cada integrante, qué hará después y cuáles fueron los bloqueos encontrados.
+* **Documentar la retrospectiva al cierre de cada sprint:** Incluir este espacio como parte obligatoria del proceso para dejar evidencia de los aprendizajes, acuerdos y oportunidades de mejora del equipo.
+* **Definir con mayor claridad las responsabilidades del equipo:** Es importante dejar explícito quién lidera, quién desarrolla, quién documenta y quién valida cada entregable para evitar vacíos y mejorar la coordinación.
+* **Mejorar la calidad de los artefactos de diseño:** Fortalecer especialmente los diagramas para que mantengan el nivel de abstracción correcto y representen mejor la arquitectura esperada del sistema.
+* **Hacer presentaciones más dinámicas y mejor distribuidas:** Involucrar de manera más visible a todos los integrantes durante la review y procurar una exposición más ágil y clara.
+
+## Detener (Cuellos de botella)
+* **Dejar documentación incompleta al cierre del sprint:** No seguir posponiendo el registro de reuniones, retrospectivas y responsables, porque eso afecta la trazabilidad del trabajo del equipo.
+* **Presentar requerimientos sin suficiente detalle de seguimiento:** Evitar subir historias incompletas o poco verificables, ya que eso dificulta medir el avance real del sprint.
+* **Mezclar niveles de abstracción en los diagramas:** No incluir detalles internos del código en diagramas que deben centrarse en despliegue o arquitectura de alto nivel.
+* **Concentrar demasiado la exposición en pocos integrantes:** Evitar que la participación del equipo quede poco visible en la review, para reflejar mejor el trabajo colaborativo.
+
+---
+
 </details>
 
 <details>
