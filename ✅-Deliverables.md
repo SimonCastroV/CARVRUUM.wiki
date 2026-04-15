@@ -175,6 +175,10 @@ The main audience of the web application will consist of individual users intere
 
 <details>
   <summary><strong>Deliverable 3: MVP</strong></summary>
+
+[text](https://github.com/SimonCastroV/CARVRUUM/wiki/%F0%9F%92%A1-Retrospectiva)
+
+
 </details>
 
 <details>
