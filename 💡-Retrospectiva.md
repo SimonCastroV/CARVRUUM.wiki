@@ -1,6 +1,8 @@
 <details>
   <summary><strong>Retrospective 1</strong></summary>
 
+# Retrospective 1
+
 ## Continue (Best Practices)
 * **Weekly meetings:** Continue holding weekly meetings and daily check-ins (Yesterday / Today / Blockers) in one place to maintain clear visibility of progress.
 * **Teamwork:** Keep working collaboratively, maintaining open and respectful communication with all stakeholders, making sure to review each member’s progress and clarify doubts with the team.
@@ -21,6 +23,8 @@
 
 <details>
   <summary><strong>Retrospective 2</strong></summary>
+
+# Retrospective 2
 
 ## Continue (Best Practices)
 * **Maintaining an organized and functional repository:** Continue the good practice of properly documenting the project in the README and keeping the repository updated, since this made execution and the overall understanding of progress easier.
@@ -48,6 +52,34 @@
 
 <details>
   <summary><strong>Retrospective 3</strong></summary>
+
+<details>
+  <summary><strong>Retrospective 3</strong></summary>
+
+# Retrospective 3
+
+## Continue (Best Practices)
+* **Maintaining clear team coordination:** Continue holding regular meetings and keeping communication open among team members, since this helped the team stay aligned during the final stage of the sprint.
+* **Preserving a well-structured Wiki and repository:** Continue documenting the project in an organized way, since having the repository, README, and Wiki updated made the deliverable easier to understand and present.
+* **Showing functional evidence of progress:** Continue supporting each sprint with visible product evidence, including implemented features, screenshots, and demo material.
+* **Using feedback to improve deliverables:** Continue reviewing the professor’s observations and applying them to both the technical artifacts and the project documentation.
+
+## Start (Improvements)
+* **Improving traceability between backlog and implementation:** Each requirement should be linked more explicitly to the functionality developed, the evidence presented, and the responsible team members.
+* **Strengthening final validation before submission:** Before closing a sprint, the team should perform a full review of documentation, diagrams, links, and implemented functionality to avoid inconsistencies.
+* **Documenting decisions made during the sprint:** Important technical and management decisions should be recorded during the sprint, not only at the end, to make the process easier to follow.
+* **Distributing presentation responsibilities more evenly:** All team members should have a more visible role during the review and presentation of results.
+* **Improving the quality of final evidence:** Screenshots, diagrams, and videos should be prepared earlier so the final deliverable looks more polished and complete.
+
+## Stop (Bottlenecks)
+* **Leaving documentation updates for the last moment:** Avoid postponing Wiki, backlog, and meeting updates until the end of the sprint, because this creates unnecessary pressure and increases the risk of missing information.
+* **Working with disconnected evidence:** Do not present artifacts, backlog items, and implemented features as separate elements without clearly showing how they relate to each other.
+* **Relying on final-week adjustments only:** Avoid concentrating too many corrections and validations in the last week, since this reduces time for deeper testing and improvement.
+* **Underestimating presentation preparation:** Do not leave the organization of the demo and final evidence to the last stage, because a stronger presentation requires preparation in advance.
+
+---
+
+</details>
 </details>
 
 <details>
