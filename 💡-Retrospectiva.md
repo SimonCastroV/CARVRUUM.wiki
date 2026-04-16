@@ -53,9 +53,6 @@
 <details>
   <summary><strong>Retrospective 3</strong></summary>
 
-<details>
-  <summary><strong>Retrospective 3</strong></summary>
-
 # Retrospective 3
 
 ## Continue (Best Practices)
@@ -79,7 +76,6 @@
 
 ---
 
-</details>
 </details>
 
 <details>
