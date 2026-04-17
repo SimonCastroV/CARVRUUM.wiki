@@ -224,7 +224,7 @@ Elegant Electric Blue `#2563EB`
 
 ## 4. Video
 
-[Video](url)
+[Video](https://youtu.be/zYjRb0LPHVw)
 
 Evidencia de la percepción de los usuarios potenciales:
 
