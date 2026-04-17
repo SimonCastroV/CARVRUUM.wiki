@@ -195,7 +195,26 @@ For this submission I improved the deployment diagram taking into account the pr
 <img width="900" height="350" alt="Modelo de Datos drawio" src="https://github.com/user-attachments/assets/30bd0a55-70d2-4b36-968b-4dac3996330f" />
 
 ## 2. Corporate Image
-Aaa
+
+### Logo
+
+<img width="500" height="165" alt="logo" src="https://github.com/user-attachments/assets/5f996c62-40e6-4d2c-8dba-4ec3c5e18e1e" />
+
+### Slogan
+
+UI/web → Buy and sell cars without friction.
+
+### Color palette
+
+Base →
+Deep Black `#0B0B0D`
+
+Secondary →
+Medium Gray `#3A3A40`
+Light Gray `#D1D1D6`
+
+Accent Color →
+Elegant Electric Blue `#2563EB`
 
 ## 3. Repository
 
