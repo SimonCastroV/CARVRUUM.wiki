@@ -223,7 +223,18 @@ Elegant Electric Blue `#2563EB`
 [README al dia](https://github.com/SimonCastroV/CARVRUUM/blob/main/README.md)
 
 ## 4. Video
-Aaa
+
+[Video](url)
+
+Evidencia de la percepción de los usuarios potenciales:
+
+Se ve bonita, limpia y organizada. Me gustan los colores azules porque hacen que la página se vea seria y agradable. También me gusta que desde el principio se entiende que es una página para comprar y vender carros.
+
+“Se ve moderna.”
+“Me gustan los colores.”
+“Se entiende rápido para qué sirve.”
+“Me gusta que tenga botón para publicar y para buscar.”
+“Está chévere que tenga el chat incluido porque eso facilita hablar con el vendedor.”
 
 ## 5. Project Management
 
