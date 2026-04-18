@@ -187,8 +187,8 @@ The main audience of the web application will consist of individual users intere
 For this submission I improved the deployment diagram taking into account the professor's feedback, who pointed out that the previous diagram mixed deployment elements with internal code details such as the .py files, which does not correspond to the correct notation for this type of diagram. For that reason I removed all those files and instead represented the account and car applications as components with their described responsibility, which is the appropriate level of abstraction. I also added the specific versions of each technology used such as Django 5.1, Python 3.13, SQLite 3 and Windows 10/11, since the sprint explicitly required it. I also included the Operating System as an execution environment, which was a real node missing from the previous diagram, and added the WSGI Server as an artifact to represent how Django runs the server. Finally, I specified in the arrow pointing to the database that the communication is handled through the Django ORM, so that the interactions between nodes are clearer and more complete.
 
 ### 1.2. Component Diagram
+<img width="656" height="498" alt="component_diagram drawio" src="https://github.com/user-attachments/assets/7f97ab57-8dc9-4959-9a68-129ed31ce934" />
 
-<img width="900" height="455" alt="Diagrama de componentes" src="https://github.com/user-attachments/assets/c839024e-ec9e-4fc1-8c9d-a84b6b6eba7f" />
 
 ### 1.3. Data Model
 
