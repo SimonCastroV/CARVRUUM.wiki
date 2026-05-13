@@ -80,4 +80,24 @@
 
 <details>
   <summary><strong>Retrospective 4</strong></summary>
+
+# Retrospective 4
+
+## Continue (Best Practices)
+* **Maintaining active and distributed contribution across the team:** Continue the good practice of having all team members commit working code during the sprint, since each member delivered at least one significant feature in this final iteration, which kept the workload balanced and the progress visible.
+* **Building on previous sprint feedback:** Continue applying the improvements identified in earlier retrospectives, particularly around traceability and documentation, since the team showed clear growth in how requirements were linked to their implementations across the sprint.
+* **Delivering complex, high-value features:** Continue the commitment to implementing technically demanding functionalities — such as 2-step verification, interactive maps, in-app notifications, and statistics — since they significantly raised the quality and completeness of the product.
+* **Supporting each other across roles:** Continue the collaborative dynamic where team members helped with testing, fixing, and reviewing outside their primary features, since this reduced individual bottlenecks and improved the overall quality of each delivery.
+
+## Start (Improvements)
+* **Distributing commits more evenly throughout the sprint:** Work should not be concentrated in one or two days of the week. Spreading implementation across the full sprint allows more time for testing, review, and iteration before the final delivery.
+* **Running end-to-end tests before the final week:** Functional testing of each feature should begin as soon as it is implemented, not only at the end of the sprint, to catch integration issues earlier and leave room for corrections.
+* **Documenting the deployment process as it is built:** Since this sprint included deploying to AWS, the configuration steps, environment variables, and infrastructure decisions should be recorded progressively, not reconstructed after the fact.
+* **Preparing the final demo earlier:** The demo material, screenshots, and video evidence should be organized at least a few days before the submission deadline so the presentation reflects the product at its best and does not rely on last-minute captures.
+
+## Stop (Bottlenecks)
+* **Clustering major feature commits at the very end of the sprint:** Avoid pushing multiple large features (such as FR16, FR13, FR14, and FR21 all within the last two days) since this leaves no buffer for testing, review, or fixing regressions before the deadline.
+* **Leaving deployment as the last task:** Do not treat cloud deployment as a step that happens only after all features are merged, since environment issues, configuration errors, and integration problems require time to resolve and should not be discovered under deadline pressure.
+* **Deferring Wiki and documentation updates to the final days:** Avoid accumulating all documentation work at the end of the sprint, as this pattern was identified in previous retrospectives and continued to create unnecessary pressure during the final submission stage.
+
 </details>
