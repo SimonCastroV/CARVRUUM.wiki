@@ -49,4 +49,4 @@
 
 # 7. Implementation Diagram
 
-<img width="900" height="500" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/29480f06-ba33-4736-9143-e8920a054859" />
+<img width="895" height="480" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/29480f06-ba33-4736-9143-e8920a054859" />
