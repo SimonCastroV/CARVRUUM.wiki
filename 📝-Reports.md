@@ -123,24 +123,45 @@
 
 ## Weekly 12: 2026-04-20
 
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|---|---|---|---|
+| **Simon Castro Valencia** | Implemented email verification for new account creation and added the ability to edit the profile and view favorites and published vehicles from the profile page. | None | Begin working on the two-factor authentication flow for login and the interactive map view to display available cars by location. |
+| **Santiago Villamizar Agudelo** | Implemented the messaging application within the platform (FR13/UR4), fixed the merge between the Mi Profile and Mi Panel pages, and resolved the email verifier issue with proper pop-up alerts on errors. | Some UX details in the chat flow needed adjustment after the initial implementation. | Continue refining the messaging experience and review Sprint 4 requirements to plan upcoming work. |
+| **Leidy Gallo Vargas** | Implemented the vehicle comparison feature, allowing users to select and compare multiple listings side by side. | None | Review and test the compare feature and begin preparing documentation updates for the sprint. |
+| **Malvin Yesid Rivera Ciro** | Implemented the profile visualization page (FR18), added the history of viewed vehicles, and developed the mark as sold functionality for listings. | None | Perform integration testing on the new profile features and support the team with any remaining fixes. |
+
 ---
 
 ## Weekly 13: 2026-04-27
+
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|---|---|---|---|
+| **Simon Castro Valencia** | Reviewed the messaging and compare features implemented the previous week and supported functional testing across the application. | None | Implement 2-step verification for login and build the interactive map view to display cars by location. |
+| **Santiago Villamizar Agudelo** | Updated the Wiki with Sprint 4 progress and reviewed pending requirements to align the backlog with the current implementation. | None | Plan and begin development of the personalized car lists feature (FR16) and continue coordinating with the team. |
+| **Leidy Gallo Vargas** | Validated the vehicle comparison feature end to end and updated the related Wiki documentation. | None | Begin designing and implementing the vehicle statistics feature (FR14) and the report a publication feature (FR21). |
+| **Malvin Yesid Rivera Ciro** | Tested the mark as sold functionality, profile visualization, and view history flows end to end and documented the findings. | Minor edge cases were identified in some filters during testing. | Fix the identified issues and begin planning the in-app notification system for messages (FR13). |
 
 ---
 
 ## Weekly 14: 2026-05-04
 
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|---|---|---|---|
+| **Simon Castro Valencia** | Implemented 2-step verification for login, created the interactive map view with car locations, and corrected the navbar by removing the FAQ, How it Works, and Benefits sections. | None | Review remaining Sprint 4 requirements and support the team in completing and integrating all pending features before the final deliverable. |
+| **Santiago Villamizar Agudelo** | Outlined the structure for the personalized car lists feature (FR16), reviewed its requirements, and coordinated with the team on dependencies. | None | Implement the personalized car lists feature (FR16) and prepare the application for the final sprint submission. |
+| **Leidy Gallo Vargas** | Designed the approach for the vehicle statistics view and the report a publication module and started working on their initial templates and models. | None | Complete the vehicle statistics feature (FR14) and the report a publication feature (FR21). |
+| **Malvin Yesid Rivera Ciro** | Resolved the edge cases found during testing and designed the model and signal structure for the in-app notification system. | None | Implement the full notification system for messages (FR13) and run final integration tests across all Sprint 4 features. |
+
 ---
 
 ## Weekly 15: 2026-05-11
 
----
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|---|---|---|---|
+| **Simon Castro Valencia** | Reviewed all Sprint 4 features and performed integration testing across the application to ensure stability before the final deliverable. | None | Support the AWS deployment, verify that all services run correctly in the cloud environment, and close any remaining documentation. |
+| **Santiago Villamizar Agudelo** | Advanced the personalized car lists feature (FR16), finalizing the models, views, templates, and admin configuration. | None | Complete and push FR16, deploy the application to AWS, configure the production environment, and document the deployment process in the Wiki. |
+| **Leidy Gallo Vargas** | Advanced the vehicle statistics feature (FR14) and the report a publication module (FR21), finalizing their logic, forms, and templates. | None | Complete and push FR14 and FR21, update the Wiki with final sprint evidence, and record the project demo video. |
+| **Malvin Yesid Rivera Ciro** | Completed the notification system (FR13) for messages and verified it integrates correctly with the messaging flow. | None | Push the notification system, perform final end-to-end testing on all Sprint 4 features, and support the AWS deployment verification. |
 
-## Weekly 16: 2026-05-18
-
----
-
-## Weekly 17: 2026-05-25
 
 ---
