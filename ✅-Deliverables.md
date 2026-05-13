@@ -269,7 +269,7 @@ aaa
 aaa
 
 ## 2.2. Implementation View
-aaa
+<img width="895" height="480" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/d322b4a6-0e00-4eed-9078-e653675280be" />
 
 ## 2.3. Data Model
 aaa
