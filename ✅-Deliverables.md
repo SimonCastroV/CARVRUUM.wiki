@@ -254,4 +254,45 @@ Se ve bonita, limpia y organizada. Me gustan los colores azules porque hacen que
 
 <details>
   <summary><strong>Deliverable 4: MVP + Documentation</strong></summary>
+
+# Entregable 4: PMV + Documentación
+
+# 1. Requisitos del proyecto
+
+## Tabla de requisitos
+
+# 2. Diseño del sistema
+
+## 2.1. Vista de Despliegue
+
+## 2.2. Vista de Implementación
+
+## 2.3. Modelo de Datos
+
+# 3. Análisis de usabilidad
+
+## Tabla de análisis de usabilidad
+
+# 4. Repositorio
+
+# 5. Video
+
+## Estructura del video
+
+### 1. Pitch
+
+### 2. Evidencia del funcionamiento de la aplicación
+
+### 3. Evidencia de percepciones del Product Owner y/o usuarios potenciales
+
+# 6. Gestión del Proyecto
+
+## 6.1. Backlog
+
+## 6.2. Reuniones semanales
+
+## 6.3. Retrospectiva
+
+# 7. Sprint Review
+
 </details>
