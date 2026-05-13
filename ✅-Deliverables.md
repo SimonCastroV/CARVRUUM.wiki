@@ -255,44 +255,46 @@ Se ve bonita, limpia y organizada. Me gustan los colores azules porque hacen que
 <details>
   <summary><strong>Deliverable 4: MVP + Documentation</strong></summary>
 
-# Entregable 4: PMV + Documentación
+# Deliverable 4: PMV + Documentation
 
-# 1. Requisitos del proyecto
 
-## Tabla de requisitos
+# 1. Project requirements
 
-# 2. Diseño del sistema
+## Requirements table
+aaa
 
-## 2.1. Vista de Despliegue
+# 2. System design
 
-## 2.2. Vista de Implementación
+## 2.1. Deployment View
+aaa
 
-## 2.3. Modelo de Datos
+## 2.2. Implementation View
+aaa
 
-# 3. Análisis de usabilidad
+## 2.3. Data Model
+aaa
 
-## Tabla de análisis de usabilidad
+# 3. Usability analysis
 
-# 4. Repositorio
+## Usability analysis table
+aaa
+
+# 4. Repository
+[README](https://github.com/SimonCastroV/CARVRUUM/blob/main/README.md) updated.
 
 # 5. Video
+[Link to video](url)
 
-## Estructura del video
-
-### 1. Pitch
-
-### 2. Evidencia del funcionamiento de la aplicación
-
-### 3. Evidencia de percepciones del Product Owner y/o usuarios potenciales
-
-# 6. Gestión del Proyecto
+# 6. Project Management
 
 ## 6.1. Backlog
+[Link to Backlog](https://github.com/users/SimonCastroV/projects/8)
 
-## 6.2. Reuniones semanales
+## 6.2. Weekly Meetings
+[Link to weeklies](https://github.com/SimonCastroV/CARVRUUM/wiki/%F0%9F%93%9D-Reports#weekly-12-2026-04-20)
 
-## 6.3. Retrospectiva
+## 6.3. Retrospective
+[Link to retrospectives](https://github.com/SimonCastroV/CARVRUUM/wiki/%F0%9F%92%A1-Retrospectiva#retrospective-4)
 
-# 7. Sprint Review
 
 </details>
