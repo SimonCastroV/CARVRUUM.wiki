@@ -272,7 +272,7 @@ aaa
 <img width="895" height="480" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/d322b4a6-0e00-4eed-9078-e653675280be" />
 
 ## 2.3. Data Model
-aaa
+<img width="895" height="460" alt="Modelo de Datos drawio" src="https://github.com/user-attachments/assets/c8f0da2d-3a63-4425-badb-521bc33aa1e6" />
 
 # 3. Usability analysis
 
