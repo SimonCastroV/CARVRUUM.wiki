@@ -307,7 +307,7 @@ Se ve bonita, limpia y organizada. Me gustan los colores azules porque hacen que
 [README](https://github.com/SimonCastroV/CARVRUUM/blob/main/README.md) updated.
 
 # 5. Video
-[Link to video](url)
+[Link to video](https://youtu.be/kZFJBfttUBU)
 
 # 6. Project Management
 
