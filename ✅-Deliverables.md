@@ -260,13 +260,34 @@ Se ve bonita, limpia y organizada. Me gustan los colores azules porque hacen que
 
 # 1. Project requirements
 
-## Requirements table
-aaa
+| Requirement identifier | Requirement Description     | Developed (Yes / No) | Sprint |
+|------------------------|-----------------------------|----------------------|---------|
+| 1  | Login and register         | yes | 1 |
+| 2  | Share vehicles             | yes | 2 |
+| 3  | Add favorites              | Yes | 2 |
+| 4  | Upload vehicles            | Yes | 2 |
+| 5  | Edir vehicles information  | Yes | 2 |
+| 6  | Filter vehicles            | Yes | 2 |
+| 7  | Delete publication         | Yes | 2 |
+| 8  | Landing page               | Yes | 2 |
+| 9  | Vehicle status             | Yes | 3 |
+| 10 | Profile visualization      | Yes | 3 |
+| 11 | History                    | Yes | 3 |
+| 12 | Chat                       | Yes | 3 |
+| 13 | Customize profile          | Yes | 3 |
+| 14 | Email verification         | Yes | 3 |
+| 15 | Compare vehicles           | Yes | 3 |
+| 16 | Report and statistics      | Yes | 4 |
+| 17 | Report a publication       | Yes | 4 |
+| 18 | Geolocalitation            | Yes | 4 |
+| 19 | 2A Login security          | Yes | 4 |
+| 20 | Listings                   | yes | 4 |
+| 21 | Notifications              | Yes | 4 |
 
 # 2. System design
 
 ## 2.1. Deployment View
-aaa
+<img width="895" height="720" alt="WhatsApp Image 2026-05-13 at 12 36 08" src="https://github.com/user-attachments/assets/2defd334-c4f4-482a-8e16-9ba534131ba6" />
 
 ## 2.2. Implementation View
 <img width="895" height="480" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/d322b4a6-0e00-4eed-9078-e653675280be" />
@@ -276,8 +297,11 @@ aaa
 
 # 3. Usability analysis
 
-## Usability analysis table
-aaa
+| Comment / Observation | Possible improvement action | Improvement implementation (Yes / No) |
+|------------------------|-----------------------------|---------------------------------------|
+| In the map section, when it moves, the cars stop appearing | It could be possible to implement an algorithm that crops the map from the JavaScript library | No |
+| The login should have two-step verification like in the registration | Using the same Django SMTP library it can be done | yes |
+| The photos should appear on the cars | Although we know it is the right thing to do, uploading the media folder would be tedious to clone or pull from the repository, and as a matter of good practices, we assume it is not the right thing to do. | no |
 
 # 4. Repository
 [README](https://github.com/SimonCastroV/CARVRUUM/blob/main/README.md) updated.
